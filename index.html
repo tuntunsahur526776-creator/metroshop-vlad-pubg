@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d15">
+<title>METROSHOP × VLAD — Team Recruitment</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#080c13;--surface:#101824;--surface2:#151f2e;--line:#263448;--gold:#ffc04a;--gold2:#ffdf91;--white:#f4f6fa;--muted:#9ba9bb;--green:#69d6a0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 3%,#25334a55,transparent 32%),radial-gradient(ellipse at 0% 40%,#7e571522,transparent 35%),var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;position:sticky;top:0;z-index:20;background:#080c13eF;border-bottom:1px solid #263448aa;backdrop-filter:blur(16px)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1.5px;font-size:17px}.brand b{color:var(--gold)}.navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:13px;font-weight:700}.navlinks a:hover{color:var(--gold)}.navcta{padding:11px 16px;border-radius:9px;background:var(--gold);color:#17130b!important}
+.hero{padding:78px 0 54px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;min-height:500px}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:900;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+h1{font-size:clamp(42px,6vw,72px);line-height:.99;letter-spacing:-3px;margin:20px 0 22px;font-weight:900}h1 span{color:var(--gold)}.hero p{max-width:580px;color:var(--muted);line-height:1.8;font-size:15px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 19px;border-radius:10px;font:800 13px Manrope;cursor:pointer;border:1px solid transparent;transition:.2s}.btn.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17130b;box-shadow:0 8px 28px #ffc04a22}.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 32px #ffc04a38}.btn.ghost{border-color:var(--line);color:var(--white);background:#ffffff05}.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-card{position:relative;min-height:340px;border:1px solid #5a4a2e;border-radius:22px;padding:28px;background:linear-gradient(145deg,#1c2a3c,#111824 60%,#342719);overflow:hidden;box-shadow:0 25px 70px #0006}
+.hero-card:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffc04a33;border-radius:50%;right:-65px;top:15px;box-shadow:0 0 0 28px #ffc04a08,0 0 0 58px #ffc04a06}
+.card-top{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:800}.big-mark{font-size:90px;font-weight:900;letter-spacing:-8px;color:#ffc04a;opacity:.95;margin:42px 0 10px;text-shadow:0 8px 45px #ffc04a55}.hero-card h3{font-size:18px;margin:0}.hero-card p{font-size:12px;margin:8px 0;color:#b6c0ce}.live{display:inline-flex;align-items:center;gap:7px;color:var(--green);font-size:11px;font-weight:800}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 58px}.stat{border:1px solid var(--line);background:#ffffff04;border-radius:13px;padding:17px 19px}.stat strong{display:block;font-size:21px;color:var(--gold)}.stat span{font-size:11px;color:var(--muted)}
+section{padding:34px 0 42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.kicker{font-size:10px;color:var(--gold);letter-spacing:2px;font-weight:900}.section-head h2{font-size:clamp(26px,4vw,37px);margin:8px 0 0;letter-spacing:-1.2px}.section-head p{color:var(--muted);font-size:12px;max-width:390px;line-height:1.7;margin:0}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.role{position:relative;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,var(--surface2),var(--surface));padding:21px;transition:.2s;overflow:hidden}.role:hover{border-color:#a77c39;transform:translateY(-3px)}.role-icon{width:42px;height:42px;border-radius:11px;background:#ffc04a14;display:grid;place-items:center;font-size:20px}.role h3{margin:15px 0 7px;font-size:16px}.role p{font-size:12px;color:var(--muted);line-height:1.7;min-height:60px}.role small{color:var(--gold);font-weight:800;font-size:10px;letter-spacing:.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.info-panel{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:24px}.info-panel h3{margin:0 0 15px;font-size:18px}.checklist{display:grid;gap:13px}.check{display:flex;gap:11px;color:var(--muted);font-size:12px;line-height:1.6}.check i{font-style:normal;color:var(--gold);font-weight:900}
+.form-wrap{border:1px solid #4c402c;background:linear-gradient(145deg,#151f2d,#0e1520);border-radius:20px;padding:clamp(20px,4vw,34px);box-shadow:0 25px 65px #0004}.form-head{display:flex;justify-content:space-between;gap:15px;align-items:start;margin-bottom:22px}.form-head h2{margin:7px 0;font-size:28px}.form-head p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}.secure{white-space:nowrap;border:1px solid #2e5b49;color:var(--green);border-radius:30px;padding:7px 10px;font-size:10px;font-weight:800}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}label{display:block;color:#c4ceda;font-size:11px;font-weight:800;margin-bottom:7px}label em{color:var(--gold);font-style:normal}input,select,textarea{width:100%;background:#080e18;border:1px solid #2a394e;color:var(--white);padding:13px 14px;border-radius:9px;font:500 12px Manrope;outline:none;transition:.2s}input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #ffc04a14}input::placeholder,textarea::placeholder{color:#68778b}select{appearance:auto}textarea{min-height:112px;resize:vertical}.consent{display:flex;align-items:flex-start;gap:9px;color:var(--muted);font-size:10px;line-height:1.6}.consent input{width:15px;margin-top:2px;accent-color:var(--gold)}.submit-row{display:flex;gap:15px;align-items:center;flex-wrap:wrap}.submit-row .btn{min-width:190px}.status{font-size:11px;color:var(--gold);min-height:18px}.fineprint{font-size:10px;color:#748398;line-height:1.6;margin:13px 0 0}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:16px}.faq summary{cursor:pointer;font-size:12px;font-weight:800}.faq p{color:var(--muted);font-size:11px;line-height:1.7;margin-bottom:0}
+.cta-band{margin:45px 0 15px;padding:28px;border-radius:16px;border:1px solid #57472c;background:linear-gradient(100deg,#302719,#141d2b);display:flex;justify-content:space-between;align-items:center;gap:20px}.cta-band h3{margin:0 0 5px;font-size:20px}.cta-band p{margin:0;color:var(--muted);font-size:11px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#78869a;font-size:10px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.hero-card{min-height:260px}.big-mark{margin:25px 0 5px}.roles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.container{width:min(100% - 28px,1120px)}.navlinks a:not(.navcta){display:none}.hero{padding:42px 0 30px}.stats{margin-bottom:30px}.roles,.split,.faq{grid-template-columns:1fr}.role p{min-height:0}.section-head{display:block}.section-head p{margin-top:10px}.form-head{display:block}.secure{display:inline-block;margin-top:10px}form{grid-template-columns:1fr}.field.full{grid-column:auto}.cta-band{display:block}.cta-band .btn{margin-top:17px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#">METROSHOP <b>× VLAD</b></a>
+<nav class="navlinks"><a href="#roles">Вакансії</a><a href="#about">Про команду</a><a href="#faq">FAQ</a><a class="navcta" href="#application">Подати заявку</a></nav>
+</div></header>
+<main class="container">
+<section class="hero">
+<div><div class="eyebrow">PUBG MOBILE · TEAM RECRUITMENT</div>
+<h1>ТВІЙ НАСТУПНИЙ<br>РІВЕНЬ — <span>У НАШІЙ</span><br><span>КОМАНДІ.</span></h1>
+<p>MetroShop x Vlad відкриває набір активних, відповідальних і творчих людей. Хочеш розвивати спільноту, працювати з командою та отримати новий досвід? Тоді ми чекаємо саме на твою заявку.</p>
+<div class="actions"><a class="btn primary" href="#application">Заповнити анкету <span>↗</span></a><a class="btn ghost" href="#roles">Переглянути посади</a></div>
+</div>
+<div class="hero-card"><div class="card-top"><span>MS × VLAD</span><span>RECRUITMENT 2026</span></div><div class="big-mark">MS</div><h3>BUILD THE TEAM. OWN THE GAME.</h3><p>Набір відкрито. Покажи, на що здатен.</p><div class="live"><i class="dot"></i> APPLICATIONS OPEN</div></div>
+</section>
+<div class="stats"><div class="stat"><strong>04+</strong><span>НАПРЯМКИ КОМАНДИ</span></div><div class="stat"><strong>24/7</strong><span>МОЖЛИВІСТЬ ПОДАТИ АНКЕТУ</span></div><div class="stat"><strong>100%</strong><span>УВАГА ДО КОЖНОЇ ЗАЯВКИ</span></div></div>
+
+<section id="roles"><div class="section-head"><div><div class="kicker">OPEN POSITIONS</div><h2>Обери свій напрямок</h2></div><p>Обери посаду, яка тобі підходить. Досвід буде перевагою, але головне — відповідальність і бажання розвиватися.</p></div>
+<div class="roles">
+<article class="role"><div class="role-icon">🛡️</div><h3>Модератор</h3><p>Підтримує порядок у чатах, допомагає учасникам і стежить за дотриманням правил.</p><small>COMMUNITY · SUPPORT</small></article>
+<article class="role"><div class="role-icon">⚙️</div><h3>Адміністратор</h3><p>Допомагає організовувати роботу команди, координує процеси та вирішує складні питання.</p><small>MANAGEMENT · OPERATIONS</small></article>
+<article class="role"><div class="role-icon">🎨</div><h3>Дизайнер</h3><p>Створює візуальний стиль: банери, аватарки, оголошення та оформлення соцмереж.</p><small>CREATIVE · DESIGN</small></article>
+<article class="role"><div class="role-icon">📣</div><h3>Менеджер</h3><p>Комунікує з кандидатами й учасниками, допомагає з організацією та відповідями.</p><small>COMMUNICATION · TEAM</small></article>
+<article class="role"><div class="role-icon">🎬</div><h3>Відеомейкер</h3><p>Монтує короткі відео, кліпи та промоматеріали для розвитку проєкту.</p><small>CONTENT · VIDEO</small></article>
+<article class="role"><div class="role-icon">🤝</div><h3>Помічник керівника</h3><p>Допомагає керівництву з поточними завданнями та координацією команди.</p><small>ASSISTANT · ORGANIZATION</small></article>
+</div></section>
+
+<section id="about"><div class="section-head"><div><div class="kicker">WHY JOIN US</div><h2>Що для нас важливо</h2></div></div>
+<div class="split"><div class="info-panel"><h3>Ми шукаємо людей, які…</h3><div class="checklist"><div class="check"><i>✓</i><span>Ввічливо спілкуються та поважають інших.</span></div><div class="check"><i>✓</i><span>Можуть приділяти час командним завданням.</span></div><div class="check"><i>✓</i><span>Готові вчитися, приймати зворотний зв'язок і розвиватися.</span></div><div class="check"><i>✓</i><span>Відповідально ставляться до своїх обов'язків.</span></div></div></div>
+<div class="info-panel"><h3>Як проходить відбір</h3><div class="checklist"><div class="check"><i>01</i><span><b>Анкета.</b> Заповнюєш форму на цій сторінці.</span></div><div class="check"><i>02</i><span><b>Розгляд.</b> Команда переглядає твою заявку.</span></div><div class="check"><i>03</i><span><b>Зв'язок.</b> Якщо кандидат підходить, ми напишемо тобі в Telegram.</span></div><div class="check"><i>04</i><span><b>Співбесіда.</b> Обговоримо посаду та наступні кроки.</span></div></div></div></div>
+</section>
+
+<section id="application"><div class="form-wrap">
+<div class="form-head"><div><div class="kicker">JOIN THE SQUAD</div><h2>Анкета кандидата</h2><p>Заповни всі обов'язкові поля чесно та уважно.</p></div><span class="secure">● ЗАХИЩЕНА ФОРМА</span></div>
+<form id="applicationForm">
+<div class="field"><label for="nickname">Ігровий нікнейм <em>*</em></label><input id="nickname" name="nickname" required maxlength="60" placeholder="Твій нік"></div>
+<div class="field"><label for="age">Вік <em>*</em></label><input id="age" name="age" type="number" min="13" max="99" required placeholder="Вкажи вік"></div>
+<div class="field"><label for="position">Бажана посада <em>*</em></label><select id="position" name="position" required><option value="">Обери посаду</option><option>Модератор</option><option>Адміністратор</option><option>Дизайнер</option><option>Менеджер</option><option>Відеомейкер</option><option>Помічник керівника</option></select></div>
+<div class="field"><label for="contact">Telegram для зв'язку <em>*</em></label><input id="contact" name="contact" required maxlength="80" placeholder="@username"></div>
+<div class="field"><label for="online">Скільки часу можеш приділяти щодня? <em>*</em></label><select id="online" name="online" required><option value="">Обери час</option><option>До 1 години</option><option>1–2 години</option><option>2–4 години</option><option>Понад 4 години</option><option>Графік змінний</option></select></div>
+<div class="field"><label for="experience">Досвід роботи в командах</label><select id="experience" name="experience"><option value="">Обери варіант</option><option>Немає досвіду</option><option>Менше 6 місяців</option><option>6–12 місяців</option><option>Понад рік</option></select></div>
+<div class="field full"><label for="skills">Твої навички та сильні сторони</label><input id="skills" name="skills" maxlength="300" placeholder="Наприклад: спілкування, монтаж, Photoshop..."></div>
+<div class="field full"><label for="motivation">Чому хочеш приєднатися до MetroShop x Vlad? <em>*</em></label><textarea id="motivation" name="motivation" required maxlength="1500" placeholder="Розкажи трохи про себе та свою мотивацію..."></textarea></div>
+<div class="field full"><label class="consent"><input type="checkbox" name="consent" required><span>Погоджуюся, що мої відповіді будуть передані адміністрації MetroShop x Vlad для розгляду заявки. Я не вказую паролі або інші секретні дані.</span></label></div>
+<div class="field full"><div class="submit-row"><button class="btn primary" type="submit">Відправити заявку <span>↗</span></button><span class="status" id="status" role="status"></span></div><p class="fineprint">Після відправлення анкета надійде адміністратору в Telegram. Надсилання можливе, коли сайт розміщений на сервері та Telegram-бот налаштований.</p></div>
+</form>
+</div></section>
+
+<section id="faq"><div class="section-head"><div><div class="kicker">FAQ</div><h2>Часті запитання</h2></div></div>
+<div class="faq">
+<details><summary>Чи обов'язково мати досвід?</summary><p>Ні. Досвід буде перевагою, але ми також розглядаємо мотивованих новачків.</p></details>
+<details><summary>Коли мені дадуть відповідь?</summary><p>Після розгляду заявки команда зв'яжеться з тобою через Telegram, якщо потрібні наступні кроки.</p></details>
+<details><summary>Чи можна податися на кілька посад?</summary><p>У формі обери основну бажану посаду, а інші навички можеш зазначити в полі про свої сильні сторони.</p></details>
+<details><summary>Чи потрібно вказувати пароль від PUBG?</summary><p>Ні. Ніколи не надсилай пароль, коди підтвердження або дані для входу.</p></details>
+</div>
+<div class="cta-band"><div><h3>Готовий стати частиною команди?</h3><p>Заповни анкету — і зроби перший крок.</p></div><a class="btn primary" href="#application">Подати заявку ↗</a></div>
+</section>
+</main>
+<footer><div class="container foot"><span>© 2026 METROSHOP × VLAD. ALL RIGHTS RESERVED.</span><span>Незалежна спільнота. Не є офіційним ресурсом PUBG MOBILE / KRAFTON.</span></div></footer>
+<script>
+const form=document.getElementById('applicationForm');
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const status=document.getElementById('status'),button=form.querySelector('button[type="submit"]');
+ const data=Object.fromEntries(new FormData(form).entries());
+ if(!data.consent){status.textContent='Потрібно підтвердити згоду.';return;}
+ button.disabled=true;button.style.opacity='.65';status.textContent='Відправляємо анкету…';
+ try{
+  const response=await fetch('/api/application',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const result=await response.json();
+  if(!response.ok)throw new Error(result.error||'Помилка відправлення');
+  status.textContent='✓ Анкету успішно відправлено. Дякуємо!';
+  form.reset();
+ }catch(err){status.textContent='Не вдалося відправити: '+err.message+'. Перевір налаштування сервера.';}
+ finally{button.disabled=false;button.style.opacity='1';}
+});
+</script>
+</body></html>
